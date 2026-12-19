@@ -154,6 +154,11 @@ Multi-agent system that autonomously **plans, retrieves, generates and verifies*
 ![RAG](https://img.shields.io/badge/RAG-24c6dc?style=for-the-badge)
 ![Multi-Agent](https://img.shields.io/badge/Multi--Agent_Systems-302b63?style=for-the-badge)
 
+**Web Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
 **Hardware & Tools**
 
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
@@ -161,7 +166,6 @@ Multi-agent system that autonomously **plans, retrieves, generates and verifies*
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6C00?style=for-the-badge&logo=autodesk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 </div>
 
